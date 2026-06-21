@@ -1,7 +1,7 @@
 const App = () => {
   return (
-    <div>
-      <h1>CineSpoilerS 🎟️</h1>
+    <div className="bg-black min-h-screen flex items-center justify-center">
+      <h1 className="text-white text-4xl font-bold">CineSpoilerS 🎟️</h1>
     </div>
   );
 };
